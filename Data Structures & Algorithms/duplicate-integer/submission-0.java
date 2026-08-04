@@ -1,0 +1,9 @@
+class Solution {
+    public boolean hasDuplicate(int[] nums) {
+        HashMap<Integer, Integer> values = new HashMap<>();
+        for (int i=0;i<nums.length;i++){
+            values.put(nums[i],i);
+        }
+        return values.size()!=nums.length;
+    }
+}
